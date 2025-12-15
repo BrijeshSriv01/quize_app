@@ -16,7 +16,7 @@ class Answerbutton extends StatelessWidget {
       onPressed: onTap,
       style: ElevatedButton.styleFrom(
         padding: EdgeInsets.symmetric(vertical: 10, horizontal: 40),
-        backgroundColor: Color.fromARGB(255, 39, 3, 137),
+        backgroundColor: Color.fromARGB(255, 56, 3, 140),
         foregroundColor: Colors.white,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(40)),
       ),
